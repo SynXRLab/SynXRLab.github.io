@@ -46,8 +46,11 @@
   badge: badge3
   type: Poster
   kind: work
+  authors: "Likun Zhao, Huantong Xian, **Shuo Yan**\\*"
   authors_short: "L Zhao, H Xian, **S Yan**\\*"
-  desc: "A mixed-reality embodied narrative experience built on the animist worldview of the Miao people, in which the maple and its surrounding world are encountered through bodily interaction."
+  link: "https://doi.org/10.1145/3829333.3847921"
+  image: images/echoes_of_the_maple.png
+  desc: "A transhuman, progressive embodied MR narrative inspired by Miao traditional ecological wisdom, revealing the dynamic relationship between humans and ecosystems through interactive storytelling."
 
 - title: "XR-Based Sensory Enhancement Design for Natural Elements in Real-World Environments"
   year: 2026
