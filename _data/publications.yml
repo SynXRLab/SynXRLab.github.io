@@ -61,7 +61,8 @@
   kind: work
   authors: "Zhu Zhu, Yuxin Wang, **Shuo Yan**\\*"
   authors_short: "Z Zhu, Y Wang, **S Yan**\\*"
-  desc: "An XR design that augments the perception of natural elements in real-world environments through multi-sensory enhancement."
+  image: images/xr_sensory_nature.jpg
+  desc: "An outdoor MR prototype (Meta Quest 3) in which touching, embracing, sitting on or stepping on trees, stones and fallen leaves triggers audio-visual augmentation of sound, scent and temperature, strengthening nature connectedness."
 
 - title: "From Narrative Participation to Bodily Enactment: XR Design Education for Embodied Cultural Knowledge"
   year: 2026
