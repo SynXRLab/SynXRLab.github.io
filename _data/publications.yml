@@ -26,6 +26,37 @@
   desc: "A body-conditioned generative system in XR that translates users' behavior into evolving generative environments, with prototypes inspired by bee, owl and shark perception."
   selected_work: true
 
+- title: "Traces of Light: An Asynchronous VR Habitat for Storing and Awakening Emotional Presence"
+  year: 2026
+  venue: "SIGGRAPH Asia 2026 Posters"
+  short: "SIGGRAPH Asia 2026"
+  badge: badge3
+  type: Poster
+  kind: work
+  authors_short: "Z Mei, X Ji, **S Yan**, T Xue"
+  desc: "An asynchronous VR habitat in which emotional traces left by earlier visitors are stored in the environment and awakened by later ones."
+
+- title: "Echoes of the Maple: MR Embodied Narrative Experience from the Perspective of Miao Animism"
+  year: 2026
+  venue: "SIGGRAPH Asia 2026 Posters"
+  short: "SIGGRAPH Asia 2026"
+  badge: badge3
+  type: Poster
+  kind: work
+  authors_short: "L Zhao, H Xian, **S Yan**\\*"
+  desc: "A mixed-reality embodied narrative experience built on the animist worldview of the Miao people, in which the maple and its surrounding world are encountered through bodily interaction."
+
+- title: "XR-Based Sensory Enhancement Design for Natural Elements in Real-World Environments"
+  year: 2026
+  venue: "ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp) 2026 Posters"
+  short: "UbiComp 2026"
+  badge: badge2
+  type: Poster
+  kind: work
+  authors: "Zhu Zhu, Yuxin Wang, **Shuo Yan**\\*"
+  authors_short: "Z Zhu, Y Wang, **S Yan**\\*"
+  desc: "An XR design that augments the perception of natural elements in real-world environments through multi-sensory enhancement."
+
 - title: "From Narrative Participation to Bodily Enactment: XR Design Education for Embodied Cultural Knowledge"
   year: 2026
   venue: "SIGGRAPH Asia 2026 Educator's Forum"

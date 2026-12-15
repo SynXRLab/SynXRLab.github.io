@@ -40,7 +40,7 @@ My research focuses on creating novel immersive XR experiences. I have published
 - Independent Project of the State Key Laboratory of Virtual Reality Technology and Systems, Project: **Research on Innovative Design of Immersive Performance under Human-AI Collaboration**(2024-2026) 虚拟现实技术与系统全国重点实验室自主课题
 
 # 🔔 News 
-- Dec, 2026 · SIGGRAPH Asia 2026, Educators Forum Talk, 📍Kuala Lumpur, Malaysia
+- Dec, 2026 · SIGGRAPH Asia 2026, Educators Forum Talk & 2 Posters, 📍Kuala Lumpur, Malaysia
 - Nov, 2026 · ICXR 2026 Conference, <a href="https://icxr.net/2026/ProgramXRGallery.html">**XR Gallery Chair**</a>, 📍Guangzhou, China
 - Oct, 2026 · Pacific Graphics 2026 Conference, Demo Presentation, 📍Singapore
 - Jan, 2026 · Visiting Researcher in Immersive Reality Lab, National University of Singapore, 📍Singapore
