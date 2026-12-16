@@ -39,6 +39,18 @@
   image: images/echoes_of_the_maple.png
   desc: "A transhuman, progressive embodied MR narrative inspired by Miao traditional ecological wisdom, revealing the dynamic relationship between humans and ecosystems through interactive storytelling."
 
+- title: "XR-Based Sensory Enhancement Design for Natural Elements in Real-World Environments"
+  year: 2026
+  venue: "ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp) 2026 Posters"
+  short: "UbiComp 2026"
+  badge: badge2
+  type: Poster
+  kind: work
+  authors: "Zhu Zhu, Yuxin Wang, **Shuo Yan**\\*"
+  authors_short: "Z Zhu, Y Wang, **S Yan**\\*"
+  image: images/xr_sensory_nature.jpg
+  desc: "An outdoor MR prototype (Meta Quest 3) in which touching, embracing, sitting on or stepping on trees, stones and fallen leaves triggers audio-visual augmentation of sound, scent and temperature, strengthening nature connectedness."
+
 - title: "Synthetic Instinct: Behavior-Conditioned Generative Environments in XR"
   year: 2026
   venue: "Pacific Graphics 2026 Interactive Demo, Singapore"
@@ -51,18 +63,6 @@
   image: images/synthetic_instinct.jpg
   desc: "A body-conditioned generative system in XR that translates users' behavior into evolving generative environments, with prototypes inspired by bee, owl and shark perception."
   selected_work: true
-
-- title: "XR-Based Sensory Enhancement Design for Natural Elements in Real-World Environments"
-  year: 2026
-  venue: "ACM International Joint Conference on Pervasive and Ubiquitous Computing (UbiComp) 2026 Posters"
-  short: "UbiComp 2026"
-  badge: badge2
-  type: Poster
-  kind: work
-  authors: "Zhu Zhu, Yuxin Wang, **Shuo Yan**\\*"
-  authors_short: "Z Zhu, Y Wang, **S Yan**\\*"
-  image: images/xr_sensory_nature.jpg
-  desc: "An outdoor MR prototype (Meta Quest 3) in which touching, embracing, sitting on or stepping on trees, stones and fallen leaves triggers audio-visual augmentation of sound, scent and temperature, strengthening nature connectedness."
 
 - title: "From Narrative Participation to Bodily Enactment: XR Design Education for Embodied Cultural Knowledge"
   year: 2026
