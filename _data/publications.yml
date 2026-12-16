@@ -13,19 +13,6 @@
 # To add a new item: copy an entry, edit the fields, keep the list in reverse chronological order.
 
 # ---------------- 2026 ----------------
-- title: "Synthetic Instinct: Behavior-Conditioned Generative Environments in XR"
-  year: 2026
-  venue: "Pacific Graphics 2026 Interactive Demo, Singapore"
-  short: "Pacific Graphics 2026"
-  badge: badge4
-  type: Demo
-  kind: work
-  authors: "Xiaomeng Wan, **Shuo Yan**\\*"
-  authors_short: "X Wan, **S Yan**\\*"
-  image: images/synthetic_instinct.jpg
-  desc: "A body-conditioned generative system in XR that translates users' behavior into evolving generative environments, with prototypes inspired by bee, owl and shark perception."
-  selected_work: true
-
 - title: "Traces of Light: An Asynchronous VR Habitat for Storing and Awakening Emotional Presence"
   year: 2026
   venue: "SIGGRAPH Asia 2026 Posters"
@@ -51,6 +38,19 @@
   link: "https://doi.org/10.1145/3829333.3847921"
   image: images/echoes_of_the_maple.png
   desc: "A transhuman, progressive embodied MR narrative inspired by Miao traditional ecological wisdom, revealing the dynamic relationship between humans and ecosystems through interactive storytelling."
+
+- title: "Synthetic Instinct: Behavior-Conditioned Generative Environments in XR"
+  year: 2026
+  venue: "Pacific Graphics 2026 Interactive Demo, Singapore"
+  short: "Pacific Graphics 2026"
+  badge: badge4
+  type: Demo
+  kind: work
+  authors: "Xiaomeng Wan, **Shuo Yan**\\*"
+  authors_short: "X Wan, **S Yan**\\*"
+  image: images/synthetic_instinct.jpg
+  desc: "A body-conditioned generative system in XR that translates users' behavior into evolving generative environments, with prototypes inspired by bee, owl and shark perception."
+  selected_work: true
 
 - title: "XR-Based Sensory Enhancement Design for Natural Elements in Real-World Environments"
   year: 2026
@@ -129,6 +129,7 @@
   link: "https://scholar.google.com/citations?view_op=view_citation&user=FZwensUAAAAJ&citation_for_view=FZwensUAAAAJ:-f6ydRqryjwC"
 
 # ---------------- 2025 ----------------
+
 - title: "Hands in Bloom: An Auditory-Accessible Immersive Experience Based on Chinese Sign Language Recognition and Gesture Tracking"
   year: 2025
   venue: "SIGGRAPH Asia 2025 Posters"
@@ -211,6 +212,7 @@
   selected_pub: true
 
 # ---------------- 2024 ----------------
+
 - title: "Beyond Realities: Designing Cross-Reality Interactions in the Immersive Narrative Experience"
   year: 2024
   venue: "IEEE International Symposium on Mixed and Augmented Reality Adjunct (ISMAR-Adjunct)"
@@ -262,6 +264,7 @@
   link: "https://scholar.google.com/citations?view_op=view_citation&user=FZwensUAAAAJ&citation_for_view=FZwensUAAAAJ:Wp0gIr-vW9MC"
 
 # ---------------- 2023 ----------------
+
 - title: "“Achi Mukua Experience Space”: A Multi-Player Immersive Experience of Yunnan ICH Dance"
   year: 2023
   venue: "SIGGRAPH Asia 2023 Art Papers"
@@ -373,6 +376,7 @@
   link: "https://scholar.google.com/citations?view_op=view_citation&user=FZwensUAAAAJ&citation_for_view=FZwensUAAAAJ:3fE2CSJIrl8C"
 
 # ---------------- 2022 ----------------
+
 - title: "Voight-Kampff 2.0"
   year: 2022
   venue: "SIGGRAPH Asia 2022 Art Gallery"
@@ -441,6 +445,7 @@
   selected_pub: true
 
 # ---------------- 2021 ----------------
+
 - title: "“Once”: Multi-perspective and Interactive VR Narrative Film"
   year: 2021
   venue: "SIGGRAPH Asia 2021 XR"
@@ -501,6 +506,7 @@
   link: "https://scholar.google.com/citations?view_op=view_citation&user=FZwensUAAAAJ&citation_for_view=FZwensUAAAAJ:ufrVoPGSRksC"
 
 # ---------------- 2020 ----------------
+
 - title: "Exploring Social Interactions for Live Performance in Virtual Reality"
   year: 2020
   venue: "SIGGRAPH Asia 2020 Posters"
@@ -543,6 +549,7 @@
   link: "https://scholar.google.com/citations?view_op=view_citation&user=FZwensUAAAAJ&citation_for_view=FZwensUAAAAJ:2osOgNQ5qMEC"
 
 # ---------------- 2015–2017 ----------------
+
 - title: "Exploring Audience Response in Performing Arts with a Brain-Adaptive Digital Performance System"
   year: 2017
   venue: "ACM Transactions on Interactive Intelligent Systems (TiiS)"
