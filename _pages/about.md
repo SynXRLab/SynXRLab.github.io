@@ -22,9 +22,13 @@ Our research spans embodied interaction, cross-reality interaction, human–AI c
 
 <span class='anchor' id='about-me'></span>
 
-Hi, I am **Shuo Yan**, an Associate Professor at [School of New Media Art & Design](https://art.buaa.edu.cn/index.htm) / [State Key Laboratory of Virtual Reality Technology and Systems](https://vrlab.buaa.edu.cn/index.htm) in [Beihang University](https://www.buaa.edu.cn/). I received my Ph.D. in Intelligent Digital Performance from Beijing Institute of Technology, during which I was a visiting Ph.D. student in the Fluid Interfaces at [MIT Media Lab](https://www.media.mit.edu/). I received the Outstanding Doctoral Dissertation Award from China Simulation Federation, the Outstanding Graduation Project Supervisor Award from Beijing Higher Education Institutions, and the Xiaomi Young Scholar Award.
+Hi, I am **Shuo Yan**, an Associate Professor and Master's Supervisor at the [School of New Media Art and Design](https://art.buaa.edu.cn/index.htm), [Beihang University](https://www.buaa.edu.cn/), and a member of the [State Key Laboratory of Virtual Reality Technology and Systems](https://vrlab.buaa.edu.cn/index.htm). I am the founder and director of SynXR Lab.
 
-My research focuses on creating novel immersive XR experiences. I have published more than 30 papers and 20 artworks at the top international HCI/XR conferences.
+I received my Ph.D. in Intelligent Digital Performance from Beijing Institute of Technology and was a visiting Ph.D. student in the Fluid Interfaces group at the [MIT Media Lab](https://www.media.mit.edu/). I have also been a visiting scholar at the National University of Singapore (NUS).
+
+My research lies at the intersection of human–computer interaction, extended reality, and digital art. I investigate how the human body mediates perception, interaction, and creative expression across physical and virtual environments. My current interests include embodied interaction, cross-reality interaction, human–AI co-creation, immersive performance, and digital cultural heritage.
+
+My research and creative works have been published or presented at international venues including CHI, IEEE VR, ISMAR, SIGGRAPH Asia, and the International Journal of Human–Computer Studies (IJHCS).
 
 ⭐ Looking for highly motivated students and research interns. 招收硕士生及暑期/日常学生科研，有意请联系本人邮箱
 
