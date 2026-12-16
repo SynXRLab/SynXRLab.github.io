@@ -16,9 +16,9 @@ redirect_from:
 {% assign url = gsDataBaseUrl | append: "google-scholar-stats/gs_data_shieldsio.json" %}
 
 <span class='anchor' id='about-SynXR Lab'></span>
-The **SynXR (Synesthesia XR) Lab** explores Human-Computer Interaction (HCI) at the intersection of synesthetic experiences and performance art in extended reality (XR) environments. Through an interdisciplinary approach combining Design, Computer Science, Psychology, and Performing Arts, **SynXR Lab** explores human–computer interaction (HCI) in extended reality (XR), with a particular focus on **the human body as a medium for perception, interaction, and creative expression**. Bringing together design, computer science, cognitive science, and the performing arts, we investigate how emerging technologies reshape the relationship between the body and the physical and virtual worlds.
+**SynXR Lab** explores human–computer interaction (HCI) in extended reality (XR), with a particular focus on **the human body as a medium for perception, interaction, and creative expression**. Bringing together design, computer science, cognitive science, and the performing arts, we investigate how emerging technologies reshape the relationship between the body and the physical and virtual worlds.
 
-Our research spans embodied interaction, cross-reality interaction, human–AI co-creation, immersive performance, and digital cultural heritage. Through the design and evaluation of interactive systems and experiences, we explore how immersive and intelligent technologies extend human capabilities, foster creativity, and enable new forms of artistic expression and cultural participation.the lab investigates how multi-sensory integration and cross-reality interactions can enhance human perception, creativity, and artistic expression in digital spaces.
+Our research spans embodied interaction, cross-reality interaction, human–AI co-creation, immersive performance, and digital cultural heritage. Through the design and evaluation of interactive systems and experiences, we explore how immersive and intelligent technologies extend human capabilities, foster creativity, and enable new forms of artistic expression and cultural participation.
 
 <span class='anchor' id='about-me'></span>
 
