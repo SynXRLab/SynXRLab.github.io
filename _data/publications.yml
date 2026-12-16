@@ -20,8 +20,8 @@
   badge: badge3
   type: Poster
   kind: work
-  authors: "Zixuan Mei, Xiaofeng Ji, **Shuo Yan**, Tong Xue"
-  authors_short: "Z Mei, X Ji, **S Yan**, T Xue"
+  authors: "Zixuan Mei, Xiaofeng Ji, **Shuo Yan**\\*, Tong Xue"
+  authors_short: "Z Mei, X Ji, **S Yan**\\*, T Xue"
   link: "https://doi.org/10.1145/3829333.3847924"
   image: images/traces_of_light.png
   desc: "An asynchronous VR habitat in which emotional traces left by earlier visitors are stored in the environment and awakened by later ones."
